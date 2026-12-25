@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>처음 오신 분께 | 서울광염교회 청년54교구</title>
 <meta name="description" content="오늘 예배 순서와 촬영 안내입니다.">
 <meta name="theme-color" content="#ffffff">
@@ -17,6 +17,7 @@ img{display:block;width:100%;object-fit:cover;background:#4a403a}
 a{color:inherit}
 a:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
 h1,h2,h3{font-weight:700;letter-spacing:-.025em;line-height:1.28}
+p{text-wrap:pretty}
 h2{font-size:clamp(27px,3.6vw,40px)}
 
 .brand{display:flex;align-items:center;gap:10px;padding:16px var(--side);font-size:15px;font-weight:600}
@@ -31,6 +32,13 @@ h1{font-size:clamp(36px,10vw,68px);letter-spacing:-.04em;line-height:1.16}
 .now i{flex:none;width:6px;border-radius:3px;background:var(--c,var(--orange))}
 .now strong{display:block;font-size:20px;line-height:1.4;letter-spacing:-.02em}
 .now span{color:#d3cdca;font-size:16px}
+
+.family{background:var(--orange);padding:52px var(--side) 60px}
+.sign{width:min(300px,82%);margin:0 auto 40px;text-align:center}
+.sign b{display:block;background:#fff;border-radius:10px;padding:26px 10px;font-size:clamp(42px,12vw,58px);font-weight:800;letter-spacing:-.04em;line-height:1.1}
+.sign::after{content:"";display:block;width:14px;height:84px;margin:0 auto;background:#7b4d28;border-radius:0 0 7px 7px}
+.family p{margin-top:16px;max-width:30em}
+.family .ask{padding-top:18px;border-top:2px solid var(--ink);margin-top:24px;font-size:19px;font-weight:600;line-height:1.55;letter-spacing:-.01em}
 
 .flow{padding:72px var(--side) 40px}
 .flow ol{list-style:none;margin-top:34px}
@@ -51,13 +59,13 @@ h1{font-size:clamp(36px,10vw,68px);letter-spacing:-.04em;line-height:1.16}
 
 .next{border-top:1px solid var(--line);padding:64px var(--side) 56px}
 .next>div>p{margin-top:12px;color:var(--soft)}
-.next ul{list-style:none;margin-top:30px;border-top:2px solid var(--ink)}
-.next li a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:12px 0;border-bottom:1px solid var(--line);font-size:18px;font-weight:600;text-decoration:none}
-.next li a:hover{border-bottom-color:var(--ink)}
-.next li a:active{background:#f5f3f2}
-.next li small{font-size:15px;font-weight:400;color:var(--soft);text-align:right}
+.bar{position:fixed;z-index:5;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}
+.bar a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:52px;border-radius:10px;background:var(--ink);color:#fff;font-size:16px;font-weight:600;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.bar a:hover{background:#4a4543}
+.bar a:active{transform:scale(.98)}
+.bar svg{width:20px;height:20px;fill:none;stroke:var(--c);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-footer{background:var(--ink);color:#fff;padding:52px var(--side) 44px}
+footer{background:var(--ink);color:#fff;padding:52px var(--side) calc(116px + env(safe-area-inset-bottom))}
 footer blockquote{font-size:19px;line-height:1.75;font-weight:500;letter-spacing:-.01em}
 footer cite{display:block;margin-top:10px;font-style:normal;font-size:15px;color:#d3cdca}
 footer address{margin-top:44px;font-style:normal;font-size:15px;color:#d3cdca}
@@ -75,8 +83,10 @@ footer address{margin-top:44px;font-style:normal;font-size:15px;color:#d3cdca}
  .film{display:grid;grid-template-columns:7fr 5fr;align-items:center}
  .film img{height:100%;min-height:540px}
  .film-text{padding-top:60px;padding-bottom:60px}
- .next{display:grid;grid-template-columns:5fr 7fr;gap:48px;padding-top:104px;padding-bottom:104px}
- .next ul{margin-top:8px}
+ .family{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center;padding-top:88px;padding-bottom:88px}
+ .sign{width:100%;max-width:340px;margin:0}
+ .next{padding-top:104px;padding-bottom:104px}
+ .bar{grid-template-columns:repeat(3,180px);justify-content:center}
  footer{display:flex;justify-content:space-between;align-items:end;gap:48px}
  footer address{text-align:right}
 }
@@ -97,12 +107,21 @@ footer address{margin-top:44px;font-style:normal;font-size:15px;color:#d3cdca}
 
 <div class="now" id="now"><i></i><div><strong>매주 토요일 오후 5시에 예배해요</strong><span>예배가 끝나면 함께 저녁을 먹어요.</span></div></div>
 
+<section class="family">
+ <div class="sign" aria-hidden="true"><b>새가족반</b></div>
+ <div>
+  <h2>예배가 끝나면<br>이 팻말을 찾아 주세요</h2>
+  <p>예배 마지막 광고 시간에 새가족반을 안내해 드려요. 예배가 끝나면 새가족반 팻말을 든 분이 기다리고 있어요. 그 앞으로 오시기만 하면 됩니다.</p>
+  <p class="ask">찾기 어렵거나 혼자 가기 쑥스러우면 이헌택&nbsp;목사님께 오셔도 좋아요. 반갑게 맞아 주실 거예요.</p>
+ </div>
+</section>
+
 <section class="flow">
  <h2>토요일 저녁 순서</h2>
  <ol>
-  <li style="--c:var(--orange)"><div class="time">5:00</div><h3>청년예배</h3><p>함께 찬양하고 말씀을 들어요. 모르는 찬양은 듣고만 계셔도 됩니다.</p></li>
+  <li style="--c:var(--orange)"><div class="time">5:00</div><h3>청년예배</h3><p>함께 찬양하고 말씀을 들어요. 모르는 찬양은 듣고만 계셔도 됩니다. 끝나면 새가족반 팻말 앞으로 오세요.</p></li>
   <li style="--c:var(--yellow)"><div class="time">6:30</div><h3>저녁 식사</h3><p>예배가 끝나면 다 같이 밥을 먹어요.</p></li>
-  <li style="--c:var(--sky)"><div class="time">7:10</div><h3>순모임</h3><p>몇 명씩 모여 한 주를 어떻게 지냈는지 이야기해요. 식사를 마친 순부터 자유롭게 시작합니다.</p></li>
+  <li style="--c:var(--sky)"><div class="time">식사 후</div><h3>순모임</h3><p>몇 명씩 모여 한 주를 어떻게 지냈는지 이야기해요. 식사를 마친 순부터 자유롭게 시작합니다.</p></li>
  </ol>
  <p class="note">그날 사정에 따라 시간이 조금 달라질 수 있어요.</p>
 </section>
@@ -111,7 +130,7 @@ footer address{margin-top:44px;font-style:normal;font-size:15px;color:#d3cdca}
  <img src="https://54.sls.or.kr/wp-content/uploads/2026/12/photo-2026-12-05-1-1536x1024.jpg" alt="헤드폰을 쓰고 예배를 촬영하는 봉사자" loading="lazy">
  <div class="film-text">
   <h2>예배 중에 사진과 영상을 찍어요</h2>
-  <p>함께한 시간을 기억하고, 오지 못한 분들과도 나누려고 청년들이 직접 촬영합니다. 사진은 54교구 홈페이지에, 영상은 유튜브에 올라가요.</p>
+  <p>함께한 시간을 기억하고, 오지 못한 분들과도 나누려고 청년들이 직접 촬영합니다. 사진은 <a href="https://54.sls.or.kr/?cat=7">54교구 홈페이지</a>에, 영상은 유튜브에 올라가요.</p>
   <p class="ask">화면에 나오고 싶지 않으시면 이헌택&nbsp;목사님께 편하게 말씀해 주세요.</p>
  </div>
 </section>
@@ -121,13 +140,14 @@ footer address{margin-top:44px;font-style:normal;font-size:15px;color:#d3cdca}
   <h2>다음 주에도 여기서 만나요</h2>
   <p>토요일 오후 5시, 서울온천빌딩 5층 503호</p>
  </div>
- <ul>
-  <li><a href="https://54.sls.or.kr/?cat=7">예배 사진 보기<small>홈페이지</small></a></li>
-  <li><a href="https://54.sls.or.kr/?cat=6">지난 설교 다시 듣기<small>홈페이지</small></a></li>
-  <li><a href="https://www.youtube.com/@slsyouth">예배 영상 보기<small>유튜브</small></a></li>
- </ul>
 </section>
 </main>
+
+<nav class="bar" aria-label="바로가기">
+ <a href="https://54.sls.or.kr/"><svg style="--c:var(--sky)" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>홈페이지</a>
+ <a href="https://www.youtube.com/@slsyouth"><svg style="--c:var(--pink)" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></svg>유튜브</a>
+ <a href="https://54.sls.or.kr/?cat=6"><svg style="--c:var(--yellow)" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v-3a8 8 0 0116 0v3M4 14h3v6H5a1 1 0 01-1-1zM20 14h-3v6h2a1 1 0 001-1z"/></svg>지난 설교</a>
+</nav>
 
 <footer>
  <blockquote>지혜 있는 자는 궁창의 빛과 같이 빛날 것이요<br>많은 사람을 옳은 데로 돌아오게 한 자는<br>별과 같이 영원토록 빛나리라<cite>다니엘서 12장 3절</cite></blockquote>
@@ -139,9 +159,9 @@ footer address{margin-top:44px;font-style:normal;font-size:15px;color:#d3cdca}
 function phase(day,min){
  if(day!==6||min>=22*60)return[-1,'매주 토요일 오후 5시에 예배해요','예배가 끝나면 함께 저녁을 먹어요.'];
  if(min<17*60)return[-1,'오늘 오후 5시에 예배가 시작돼요','편한 자리에 앉아 계시면 됩니다.'];
- if(min<18*60+30)return[0,'지금은 예배 시간이에요','6시 30분에 다 같이 저녁을 먹어요.'];
- if(min<19*60+10)return[1,'이제 저녁 식사 시간이에요','예배가 길어지는 날에는 조금 늦게 시작해요.'];
- return[2,'지금은 순모임 시간이에요','어느 순으로 갈지 모르겠다면 옆 친구에게 물어보세요.'];
+ if(min<18*60+30)return[0,'지금은 예배 시간이에요','예배가 끝나면 새가족반 팻말을 찾아 주세요.'];
+ if(min<19*60+10)return[1,'이제 저녁 식사 시간이에요','새가족반 팻말을 못 찾으셨다면 목사님께 오세요.'];
+ return[2,'식사를 마치면 순모임을 해요','어디로 갈지 모르겠다면 옆 친구에게 물어보세요.'];
 }
 function show(){
  const k=new Date(Date.now()+9*36e5); // 한국 시각
